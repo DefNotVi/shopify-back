@@ -1,0 +1,13 @@
+package cl.back.shopify.service;
+
+import cl.back.shopify.model.LoginRequest;
+import cl.back.shopify.model.AuthResponse;
+import org.springframework.stereotype.Service;
+
+@Service
+public class AuthService {
+    public AuthResponse autenticar(LoginRequest loginRequest) {
+        // Token provisorio para que compile el controlador
+        return new AuthResponse("token-de-prueba-mvc");
+    }
+}
